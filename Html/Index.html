@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio websute</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/Css/shiv.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-dark bg-dark navbar-expand-lg fixed-top">
+        <div class="container d-flex justify-content-between">
+
+            <a class="navbar-brand" href="#">Shivang Pandya</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Contact">Contact Me</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <section id="Home" class="main text-center">
+        <div class="content">
+            <h1>Hi, I'm Shivang Pandya</h1>
+            <p>Full Stack Developer | React JS Developer </p>
+            <a href="#Projects" class="btn btn-primary btn-lg mt-4">View My Work</a>
+        </div>
+    </section>
+
+    <div id="About" class="container py-5">
+
+        <h1 class="about-title ">About Me</h1>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-5 text-center">
+                <img src="/Assets/Aboutimg.jpg" class="about-img">
+            </div>
+
+            <div class="col-md-7">
+                <p class="main-text ">
+                    Hello! I am a passionate full stack web developer.
+                    I specialize in HTML, CSS, Bootstrap and JavaScript.
+                </p>
+
+                <p class="sub-text">
+                    I aim to build user-friendly and simple to use websites that bring ideas to life
+                    and make services easy to use.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="Skills" class="container py-5">
+        <h1 class="text-center mb-5" style="font-size: 48px; font-weight: 700; ">Skills</h1>
+
+        <div class="row g-5">
+            <div class="col-md-6">
+                <p class="skill-title">HTML</p>
+                <div class="progress mb-4">
+                    <div class="progress-bar bg-primary" style="width: 90%;">90%</div>
+                </div>
+
+                <p class="skill-title">CSS</p>
+                <div class="progress mb-4">
+                    <div class="progress-bar" style="width: 70%; background-color:#18c5f1;">70%</div>
+                </div>
+
+                <p class="skill-title">Bootstrap</p>
+                <div class="progress mb-4">
+                    <div class="progress-bar bg-success" style="width: 60%;">60%</div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <p class="skill-title">JavaScript</p>
+                <div class="progress mb-4">
+                    <div class="progress-bar bg-warning text-dark" style="width: 50%;">50%</div>
+                </div>
+
+                <p class="skill-title">React JS</p>
+                <div class="progress mb-4">
+                    <div class="progress-bar bg-danger" style="width: 55%;">55%</div>
+                </div>
+
+                <p class="skill-title">Data Structure - CPP</p>
+                <div class="progress mb-4">
+                    <div class="progress-bar bg-dark" style="width: 40%;">40%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container py-5">
+
+        <h1 class="section-title">Education and Experience</h1>
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+                <div class="edu-card">
+                    <h3 class="edu-title">Bachelor in Computer Application</h3>
+                    <div class="edu-sub">Marwadi University, 2025 - 2026</div>
+                    <p class="edu-desc">
+                        I have done my BCA where I studied web development, data structure and software engineering
+                        with <strong>80%</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="edu-card">
+                    <h3 class="edu-title">Frontend Internship</h3>
+                    <div class="edu-sub">Infosys Technologies, Dec 2025 - Jun 2026</div>
+                    <p class="edu-desc">
+                        Built responsive pages and worked on improving website accessibility using Bootstrap and CSS.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Projects" class="container py-5">
+        <h1 class="section-title">My Projects</h1>
+
+        <div class="text-center buttons mb-4">
+            <button class="btn btn-outline-primary">All</button>
+            <button class="btn btn-outline-secondary">Web Design</button>
+            <button class="btn btn-outline-success">UI/UX</button>
+            <button class="btn btn-outline-danger">Bootstrap</button>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card project-card">
+                    <img src="/Assets/Pro_img_1.jpg" class="project-img" alt="">
+                    <div class="card-body">
+                        <h5 class="project-title">Weather App</h5>
+                        <p class="project-desc">A responsive weather app ...</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card project-card">
+                    <img src="/Assets/Pro_img_2.jpg" class="project-img" alt="">
+                    <div class="card-body">
+                        <h5 class="project-title">Portfolio Project</h5>
+                        <p class="project-desc">
+                            A responsive portfolio website built using <strong>HTML, CSS and JavaScript</strong>,
+                            with the latest trending UI design.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card project-card">
+                    <img src="/Assets/Pro_img_3.png" class="project-img" alt="">
+                    <div class="card-body">
+                        <h5 class="project-title">Text Utils App</h5>
+                        <p class="project-desc">
+                            A text utility website built using <strong>HTML, CSS and JavaScript</strong>, providing
+                            tools like uppercase, lowercase, copy and more.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <section id="Contact" class="py-6 bg-light">
+        <div class="container" style="border: 1px solid rgb(211, 208, 208);">
+            <h2 class="text-center mb-5 fw-bold" style="font-size: 80px;">Contact Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter Your Full Name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Enter Your Email" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="4" required></textarea>
+                        </div>
+
+                        <div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4">
+        &copy; 2026 Shivang Pandya || Made with Bootstrap
+    </footer>
+</body>
+</html>
